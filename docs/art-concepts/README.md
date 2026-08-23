@@ -4,6 +4,8 @@ Generated on 2026-08-23 with the built-in OpenAI image generation tool. No input
 
 Temporal provenance note: the three candidates and the prompts below were completed before the later workspace appearance of two unverified reference images recorded as `EXP-2026-001`. Those files were not generation inputs, are not approved project assets, and do not supersede the selected Pastel Toy Kit direction. See the [source exposure log](../compliance/source-exposure-log.md).
 
+Later world-concept generations for the floating-island direction (C-01) are recorded separately in [world-concept-prompts.md](./world-concept-prompts.md). The `Avoid: ... floating fantasy islands` clause in the three prompts below predates that decision and is kept as an unmodified record of what was actually run.
+
 All three candidates use the same comparison frame: a 16:9 desktop editor with a top toolbar, left module palette, central isometric park viewport, right inspector, and bottom status controls.
 
 ## 1. Soft Commons

@@ -68,50 +68,103 @@
       }
     },
     {
-      "id": "quarantine-example-objects",
-      "path": "example_objects.png",
-      "type": "unverified-reference-image",
-      "mediaType": "image/webp",
-      "creator": "Unknown; supplied in the workspace by the project owner",
-      "source": "Added after the three approved concept candidates were generated; original origin and rights were not supplied",
+      "id": "concept-world-v8",
+      "path": "docs/art-concepts/world-concept-08.png",
+      "type": "concept-image",
+      "mediaType": "image/png",
+      "creator": "higgsfield AI image generation (nano_banana_2), directed by project owner and Claude",
+      "source": "Original AI image generation; full prompt and evaluation recorded in docs/art-concepts/world-concept-prompts.md",
       "acquiredAt": "2026-08-23",
-      "license": "LicenseRef-UNKNOWN-QUARANTINED",
+      "license": "Higgsfield 서비스 약관에 따른 생성 출력물. 소유자가 2026-08-23 사용 범위를 확인했다.",
       "modified": false,
-      "sha256": "282b1282dda1c26f8040e5b5025a26bc994b4fec3500bd39bfab336a1d9bb402",
-      "evidence": ["docs/compliance/source-exposure-log.md", "docs/art/asset-concept-brief.md"],
+      "sha256": "cf68020830e69ded218ca054cbb2439a44cb298037559364871f0b9a2a5d45f7",
+      "evidence": "docs/art-concepts/world-concept-prompts.md",
       "firstCommit": "PENDING_INITIAL_COMMIT",
-      "releaseScope": "development",
+      "releaseScope": "documentation",
       "licenseReview": {
-        "status": "pending",
-        "reviewedBy": "Unassigned independent reviewer",
+        "status": "approved",
+        "reviewedBy": "프로젝트 소유자",
         "reviewedAt": "2026-08-23",
-        "scope": "Quarantined working-tree reference; not approved for commit, generation input, production, documentation publication, or distribution",
-        "evidence": "docs/compliance/source-exposure-log.md"
+        "scope": "소유자가 2026-08-23 방향 기준 플레이트로 승인. 문서 자산으로만 사용하며 런타임 텍스처·UI 자산이나 생성 입력으로 사용하지 않는다.",
+        "evidence": "docs/art-concepts/world-concept-prompts.md",
+        "notes": "소유자가 Higgsfield 서비스 약관상 출력물 사용 범위를 확인하고 문서 자산 사용을 승인했다."
       },
-      "notes": "The file extension is .png but its detected media type is WebP. Release audit must remain blocked until the owner removes it from the repository scope or supplies verifiable origin, rights, and an independent approval."
+      "aiGeneration": {
+        "provider": "Higgsfield",
+        "tool": "higgsfield MCP generate_image",
+        "model": "nano_banana_2 (requested nano_banana_pro)",
+        "generatedAt": "2026-08-23",
+        "promptEvidence": "docs/art-concepts/world-concept-prompts.md",
+        "inputAssetIds": [],
+        "inputStatement": "No reference image, style reference or attachment was supplied as input. The prompt was derived only from the text specification in docs/art/asset-concept-brief.md."
+      },
+      "notes": "v8. 소유자 승인 기준 플레이트. 지시서 §3.8의 \"주제는 형태로만 드러낸다\"에서 한 가지 벗어난다 — 두 건물 정면에 영문 상호가 들어갔다. 이미지 한 건에 한정한 허용 이탈이며, 개별 건물 에셋에는 문자를 넣지 않는다. 판정 전문은 world-concept-prompts.md의 v8 절에 있다."
     },
     {
-      "id": "quarantine-example-world",
-      "path": "example_world.png",
-      "type": "unverified-reference-image",
+      "id": "concept-prop-postoffice-p1",
+      "path": "docs/art-concepts/prop-postoffice-01.png",
+      "type": "concept-image",
       "mediaType": "image/png",
-      "creator": "Unknown; supplied in the workspace by the project owner",
-      "source": "Added after the three approved concept candidates were generated; original origin and rights were not supplied",
+      "creator": "higgsfield AI image generation (nano_banana_2), directed by project owner and Claude",
+      "source": "Original AI image generation; full prompt and evaluation recorded in docs/art-concepts/prop-concept-prompts.md",
       "acquiredAt": "2026-08-23",
-      "license": "LicenseRef-UNKNOWN-QUARANTINED",
+      "license": "Higgsfield 서비스 약관에 따른 생성 출력물. 소유자가 2026-08-23 사용 범위를 확인했다.",
       "modified": false,
-      "sha256": "298fd79a2a106f4c793e36a3d11876db27b85233148daaff1c6ffd1a1c7e5780",
-      "evidence": ["docs/compliance/source-exposure-log.md", "docs/art/asset-concept-brief.md"],
+      "sha256": "dfe2a399e0acf0d32aeea151a6f0432367f90725f7286b52d5001028632d45aa",
+      "evidence": "docs/art-concepts/prop-concept-prompts.md",
       "firstCommit": "PENDING_INITIAL_COMMIT",
-      "releaseScope": "development",
+      "releaseScope": "documentation",
       "licenseReview": {
-        "status": "pending",
-        "reviewedBy": "Unassigned independent reviewer",
+        "status": "approved",
+        "reviewedBy": "프로젝트 소유자",
         "reviewedAt": "2026-08-23",
-        "scope": "Quarantined working-tree reference; not approved for commit, generation input, production, documentation publication, or distribution",
-        "evidence": "docs/compliance/source-exposure-log.md"
+        "scope": "프롭 근접 품질 기준 검토용 문서 자산. 런타임 텍스처나 UI 자산, 생성 입력으로 사용하지 않는다.",
+        "evidence": "docs/art-concepts/prop-concept-prompts.md",
+        "notes": "소유자가 Higgsfield 서비스 약관상 출력물 사용 범위를 확인하고 문서 자산 사용을 승인했다."
       },
-      "notes": "Release audit must remain blocked until the owner removes this file from repository scope or supplies verifiable origin, rights, and an independent approval."
+      "aiGeneration": {
+        "provider": "Higgsfield",
+        "tool": "higgsfield MCP generate_image",
+        "model": "nano_banana_2 (requested nano_banana_pro)",
+        "generatedAt": "2026-08-23",
+        "promptEvidence": "docs/art-concepts/prop-concept-prompts.md",
+        "inputAssetIds": [],
+        "inputStatement": "No reference image, style reference or attachment was supplied as input. The prompt was derived only from the text specification in docs/art/asset-concept-brief.md."
+      },
+      "notes": "p1. 프롭 등급의 첫 검증. 디오라마 받침·L3 근접 디테일·재질 분화·표면에 그린 명암이 확인됐다. 팔레트가 코랄 단색에 가까워 §5.2 명도 차에 미달하며, 이는 p2에서 해결됐다. 판정 전문은 prop-concept-prompts.md의 p1 절에 있다."
+    },
+    {
+      "id": "concept-character-moa-c1",
+      "path": "docs/art-concepts/char-moa-01.png",
+      "type": "concept-image",
+      "mediaType": "image/png",
+      "creator": "higgsfield AI image generation (nano_banana_2), directed by project owner and Claude",
+      "source": "Original AI image generation; full prompt and evaluation recorded in docs/art-concepts/character-concept-prompts.md",
+      "acquiredAt": "2026-08-23",
+      "license": "Higgsfield 서비스 약관에 따른 생성 출력물. 소유자가 2026-08-23 사용 범위를 확인했다.",
+      "modified": false,
+      "sha256": "81c20d128605c23cacc6c1177450462baa09beebc7ece7f754c5b22a131fc7c0",
+      "evidence": "docs/art-concepts/character-concept-prompts.md",
+      "firstCommit": "PENDING_INITIAL_COMMIT",
+      "releaseScope": "documentation",
+      "licenseReview": {
+        "status": "approved",
+        "reviewedBy": "프로젝트 소유자",
+        "reviewedAt": "2026-08-23",
+        "scope": "캐릭터 사양 검토용 문서 자산. 런타임 자산이나 생성 입력으로 사용하지 않는다.",
+        "evidence": "docs/art-concepts/character-concept-prompts.md",
+        "notes": "소유자가 Higgsfield 서비스 약관상 출력물 사용 범위를 확인하고 문서 자산 사용을 승인했다."
+      },
+      "aiGeneration": {
+        "provider": "Higgsfield",
+        "tool": "higgsfield MCP generate_image",
+        "model": "nano_banana_2 (requested nano_banana_pro)",
+        "generatedAt": "2026-08-23",
+        "promptEvidence": "docs/art-concepts/character-concept-prompts.md",
+        "inputAssetIds": [],
+        "inputStatement": "No reference image, style reference or attachment was supplied as input. The prompt was derived only from the text specification in docs/art/asset-concept-brief.md."
+      },
+      "notes": "c1. C-03 승계에 따른 사람 형태 아바타의 첫 시각화. 소유자가 2026-08-23 이 비율을 승인했고, 지시서 §7.2의 등신 수치를 이 이미지 실측값으로 개정했다. 판정 전문은 character-concept-prompts.md의 c1 절에 있다."
     }
   ]
 }

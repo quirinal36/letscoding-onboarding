@@ -1,0 +1,9 @@
+node_modules
+dist
+coverage
+.DS_Store
+*.local
+*.tsbuildinfo
+# 출처 미확인 참고 이미지 재반입 방지 (EXP-2026-001)
+example_objects.png
+example_world.png
