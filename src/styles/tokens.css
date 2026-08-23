@@ -1,0 +1,56 @@
+:root {
+  color-scheme: light;
+  --paper: #fffaf2;
+  --surface: #fffdf8;
+  --surface-raised: #ffffff;
+  --ink: #34312f;
+  --ink-muted: #756f69;
+  --line: #e7ded2;
+  --line-strong: #cfc2b4;
+  --mint: #8bd5c5;
+  --mint-deep: #4da996;
+  --butter: #ffd86a;
+  --butter-deep: #dba930;
+  --coral: #fa8679;
+  --coral-deep: #c84f46;
+  --lavender: #b8a5e5;
+  --lavender-deep: #8068bc;
+  --leaf: #9acb67;
+  --leaf-deep: #5d9137;
+  --sky: #cfeaff;
+  --danger: #d94841;
+  --focus: #1268d1;
+  --shadow-soft: 0 8px 26px rgb(83 67 51 / 10%);
+  --shadow-panel: 0 2px 8px rgb(83 67 51 / 9%), 0 16px 34px rgb(83 67 51 / 7%);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --topbar-height: 70px;
+  --sidebar-width: 286px;
+  --inspector-width: 310px;
+  font-family:
+    Inter,
+    Pretendard,
+    ui-rounded,
+    'SF Pro Rounded',
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+}

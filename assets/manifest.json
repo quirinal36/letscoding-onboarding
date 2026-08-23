@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "concept-soft-commons",
+      "path": "docs/art-concepts/01-soft-commons.png",
+      "type": "concept-image",
+      "creator": "OpenAI built-in image generation tool, directed by project owner and Codex",
+      "source": "Original generation; prompt recorded in docs/art-concepts/README.md",
+      "acquiredAt": "2026-08-23",
+      "license": "Project-owned generated output; subject to OpenAI service terms",
+      "modified": false,
+      "sha256": "d0257ee59148e9e30b587717749df1c099d507e5decb43a9935e3670c6297558",
+      "evidence": "docs/art-concepts/README.md",
+      "releaseScope": "documentation",
+      "aiGeneration": {
+        "provider": "OpenAI",
+        "tool": "built-in image generation",
+        "model": "OpenAI image generation model (service-selected)",
+        "generatedAt": "2026-08-23",
+        "promptEvidence": "docs/art-concepts/README.md",
+        "inputAssetIds": [],
+        "inputStatement": "No reference image or third-party asset was supplied as input."
+      }
+    },
+    {
+      "id": "concept-pastel-toy-kit",
+      "path": "docs/art-concepts/02-pastel-toy-kit.png",
+      "type": "concept-image",
+      "creator": "OpenAI built-in image generation tool, directed by project owner and Codex",
+      "source": "Original generation; prompt recorded in docs/art-concepts/README.md",
+      "acquiredAt": "2026-08-23",
+      "license": "Project-owned generated output; subject to OpenAI service terms",
+      "modified": false,
+      "sha256": "057198baa6fb3e7d78ee906dbb2f1b261124dfa071f8816bcfc8ef3953cb07d0",
+      "evidence": "docs/art-concepts/README.md",
+      "releaseScope": "documentation",
+      "aiGeneration": {
+        "provider": "OpenAI",
+        "tool": "built-in image generation",
+        "model": "OpenAI image generation model (service-selected)",
+        "generatedAt": "2026-08-23",
+        "promptEvidence": "docs/art-concepts/README.md",
+        "inputAssetIds": [],
+        "inputStatement": "No reference image or third-party asset was supplied as input."
+      }
+    },
+    {
+      "id": "concept-paper-garden-studio",
+      "path": "docs/art-concepts/03-paper-garden-studio.png",
+      "type": "concept-image",
+      "creator": "OpenAI built-in image generation tool, directed by project owner and Codex",
+      "source": "Original generation; prompt recorded in docs/art-concepts/README.md",
+      "acquiredAt": "2026-08-23",
+      "license": "Project-owned generated output; subject to OpenAI service terms",
+      "modified": false,
+      "sha256": "81fa41cc4cd0299e224ee412169e2bdc884f698b1c6d06f58082b016925a49d1",
+      "evidence": "docs/art-concepts/README.md",
+      "releaseScope": "documentation",
+      "aiGeneration": {
+        "provider": "OpenAI",
+        "tool": "built-in image generation",
+        "model": "OpenAI image generation model (service-selected)",
+        "generatedAt": "2026-08-23",
+        "promptEvidence": "docs/art-concepts/README.md",
+        "inputAssetIds": [],
+        "inputStatement": "No reference image or third-party asset was supplied as input."
+      }
+    },
+    {
+      "id": "quarantine-example-objects",
+      "path": "example_objects.png",
+      "type": "unverified-reference-image",
+      "mediaType": "image/webp",
+      "creator": "Unknown; supplied in the workspace by the project owner",
+      "source": "Added after the three approved concept candidates were generated; original origin and rights were not supplied",
+      "acquiredAt": "2026-08-23",
+      "license": "LicenseRef-UNKNOWN-QUARANTINED",
+      "modified": false,
+      "sha256": "282b1282dda1c26f8040e5b5025a26bc994b4fec3500bd39bfab336a1d9bb402",
+      "evidence": ["docs/compliance/source-exposure-log.md", "docs/art/asset-concept-brief.md"],
+      "firstCommit": "PENDING_INITIAL_COMMIT",
+      "releaseScope": "development",
+      "licenseReview": {
+        "status": "pending",
+        "reviewedBy": "Unassigned independent reviewer",
+        "reviewedAt": "2026-08-23",
+        "scope": "Quarantined working-tree reference; not approved for commit, generation input, production, documentation publication, or distribution",
+        "evidence": "docs/compliance/source-exposure-log.md"
+      },
+      "notes": "The file extension is .png but its detected media type is WebP. Release audit must remain blocked until the owner removes it from the repository scope or supplies verifiable origin, rights, and an independent approval."
+    },
+    {
+      "id": "quarantine-example-world",
+      "path": "example_world.png",
+      "type": "unverified-reference-image",
+      "mediaType": "image/png",
+      "creator": "Unknown; supplied in the workspace by the project owner",
+      "source": "Added after the three approved concept candidates were generated; original origin and rights were not supplied",
+      "acquiredAt": "2026-08-23",
+      "license": "LicenseRef-UNKNOWN-QUARANTINED",
+      "modified": false,
+      "sha256": "298fd79a2a106f4c793e36a3d11876db27b85233148daaff1c6ffd1a1c7e5780",
+      "evidence": ["docs/compliance/source-exposure-log.md", "docs/art/asset-concept-brief.md"],
+      "firstCommit": "PENDING_INITIAL_COMMIT",
+      "releaseScope": "development",
+      "licenseReview": {
+        "status": "pending",
+        "reviewedBy": "Unassigned independent reviewer",
+        "reviewedAt": "2026-08-23",
+        "scope": "Quarantined working-tree reference; not approved for commit, generation input, production, documentation publication, or distribution",
+        "evidence": "docs/compliance/source-exposure-log.md"
+      },
+      "notes": "Release audit must remain blocked until the owner removes this file from repository scope or supplies verifiable origin, rights, and an independent approval."
+    }
+  ]
+}

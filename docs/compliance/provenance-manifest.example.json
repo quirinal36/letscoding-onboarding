@@ -1,0 +1,31 @@
+{
+  "$comment": "NON-CANONICAL EXAMPLE ONLY. Real records belong in assets/manifest.json.",
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "example-park-bench",
+      "path": "assets/models/example-park-bench.glb",
+      "type": "model",
+      "mediaType": "model/gltf-binary",
+      "creator": "Example project artist",
+      "source": "Original project work; editable source at assets/source/example-park-bench.blend",
+      "acquiredAt": "2026-08-23",
+      "license": "LicenseRef-Project-Owned",
+      "modified": false,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "evidence": ["docs/compliance/provenance-policy.md"],
+      "sourceFiles": ["assets/source/example-park-bench.blend"],
+      "firstCommit": "PENDING_INITIAL_COMMIT",
+      "releaseScope": "development",
+      "licenseReview": {
+        "status": "pending",
+        "reviewedBy": "example reviewer",
+        "reviewedAt": "2026-08-23",
+        "scope": "Example only; no distribution approval",
+        "evidence": "docs/compliance/provenance-policy.md",
+        "notes": "Replace every example value when adding a real record to assets/manifest.json."
+      },
+      "notes": "This path and hash are intentionally illustrative and must never be copied into the canonical manifest."
+    }
+  ]
+}

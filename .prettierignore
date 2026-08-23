@@ -1,0 +1,6 @@
+dist
+coverage
+node_modules
+package-lock.json
+docs/art-concepts/*.png
+release/THIRD_PARTY_NOTICES.md

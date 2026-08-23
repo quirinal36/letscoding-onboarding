@@ -1,0 +1,249 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/quirinal36/letscoding-onboarding/blob/main/docs/compliance/provenance-manifest.schema.json",
+  "title": "assets/manifest.json provenance schema",
+  "description": "Validation schema for the canonical repository asset manifest at assets/manifest.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "assets"],
+  "properties": {
+    "$comment": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/asset"
+      }
+    }
+  },
+  "$defs": {
+    "repositoryPath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*$"
+    },
+    "evidencePathList": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/repositoryPath"
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/repositoryPath"
+          }
+        }
+      ]
+    },
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "path",
+        "type",
+        "creator",
+        "source",
+        "acquiredAt",
+        "license",
+        "modified",
+        "sha256",
+        "evidence"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)+$"
+        },
+        "path": {
+          "$ref": "#/$defs/repositoryPath"
+        },
+        "type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mediaType": {
+          "type": "string",
+          "pattern": "^[a-z0-9!#$&^_.+-]+/[a-z0-9!#$&^_.+-]+$"
+        },
+        "creator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "acquiredAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "modified": {
+          "type": "boolean"
+        },
+        "modificationNotes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidencePathList"
+        },
+        "sourceFiles": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/repositoryPath"
+          }
+        },
+        "basedOnAssetIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)+$"
+          }
+        },
+        "firstCommit": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{40}$"
+            },
+            {
+              "const": "PENDING_INITIAL_COMMIT"
+            }
+          ]
+        },
+        "releaseScope": {
+          "enum": ["documentation", "test", "development", "production"]
+        },
+        "licenseReview": {
+          "$ref": "#/$defs/review"
+        },
+        "aiGeneration": {
+          "$ref": "#/$defs/aiGeneration"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "modified": {
+                "const": true
+              }
+            },
+            "required": ["modified"]
+          },
+          "then": {
+            "required": ["modificationNotes"]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "releaseScope": {
+                "const": "production"
+              }
+            },
+            "required": ["releaseScope"]
+          },
+          "then": {
+            "required": ["sourceFiles", "firstCommit", "licenseReview"]
+          }
+        }
+      ]
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reviewedBy", "reviewedAt", "scope", "evidence"],
+      "properties": {
+        "status": {
+          "enum": ["pending", "approved", "rejected"]
+        },
+        "reviewedBy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewedAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidencePathList"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "aiGeneration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider",
+        "tool",
+        "model",
+        "generatedAt",
+        "promptEvidence",
+        "inputAssetIds",
+        "inputStatement"
+      ],
+      "properties": {
+        "provider": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tool": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "generatedAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "promptEvidence": {
+          "$ref": "#/$defs/evidencePathList"
+        },
+        "inputAssetIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)+$"
+          }
+        },
+        "inputStatement": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}
