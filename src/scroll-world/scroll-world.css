@@ -1,0 +1,127 @@
+html[data-route='world'],
+html[data-route='world'] body,
+html[data-route='world'] #root {
+  height: auto;
+  min-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+html[data-route='world'] {
+  background: #f7eedc;
+  scroll-behavior: smooth;
+}
+
+.scroll-world-page {
+  --sw-bg: #f7eedc;
+  --sw-ink: #302923;
+  --sw-ink-soft: #6d6258;
+  --sw-accent: #8e80cf;
+  min-height: 100vh;
+  background: #f7eedc;
+}
+
+.world-skip {
+  position: fixed;
+  z-index: 2000;
+  top: 10px;
+  left: 10px;
+  padding: 11px 16px;
+  border-radius: 999px;
+  color: white;
+  background: #302923;
+  font-weight: 750;
+  text-decoration: none;
+  transform: translateY(-160%);
+}
+
+.world-skip:focus {
+  transform: translateY(0);
+}
+
+.scroll-world-page .sw-copylayer::before {
+  width: min(62vw, 860px);
+  background: linear-gradient(
+    90deg,
+    rgb(247 238 220 / 96%) 0%,
+    rgb(247 238 220 / 84%) 28%,
+    rgb(247 238 220 / 42%) 52%,
+    transparent 76%
+  );
+}
+
+.scroll-world-page .sw-topbar {
+  background: linear-gradient(180deg, rgb(247 238 220 / 72%), transparent);
+}
+
+.scroll-world-page .sw-brand__mark {
+  width: 31px;
+  height: 31px;
+  border: 2px solid rgb(255 255 255 / 72%);
+  border-radius: 50% 50% 44% 44%;
+  background: radial-gradient(circle at 50% 38%, #f7eedc 0 14%, #f2c64d 16% 24%, #8e80cf 26% 100%);
+}
+
+.scroll-world-page .sw-copy__title {
+  max-width: 9ch;
+  font-size: clamp(2.35rem, 5vw, 4.75rem);
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.scroll-world-page .sw-copy__body {
+  font-weight: 540;
+}
+
+.scroll-world-page .sw-btn--primary,
+.scroll-world-page .sw-topcta {
+  color: #fffdf8;
+  background: #302923;
+  box-shadow: 0 12px 30px rgb(48 41 35 / 20%);
+}
+
+.scroll-world-page .sw-scene::after {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(22 43 61 / 2%), transparent 38%, rgb(48 41 35 / 8%));
+  content: '';
+  pointer-events: none;
+}
+
+.world-noscript {
+  max-width: 720px;
+  padding: 72px 24px;
+  margin: 0 auto;
+}
+
+@media (max-width: 860px) {
+  .scroll-world-page .sw-copylayer::before {
+    width: 100%;
+    background: linear-gradient(
+      0deg,
+      rgb(247 238 220 / 98%) 8%,
+      rgb(247 238 220 / 78%) 42%,
+      transparent 78%
+    );
+  }
+
+  .scroll-world-page .sw-copy {
+    right: 48px;
+  }
+
+  .scroll-world-page .sw-copy__title {
+    max-width: 13ch;
+  }
+
+  .scroll-world-page .sw-topcta {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-route='world'] {
+    scroll-behavior: auto;
+  }
+}

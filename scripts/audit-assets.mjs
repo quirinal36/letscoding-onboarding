@@ -34,6 +34,7 @@ const binaryExtensions = new Set([
   '.mid',
   '.midi',
   '.mp3',
+  '.mp4',
   '.obj',
   '.ogg',
   '.otf',
@@ -50,7 +51,7 @@ const binaryExtensions = new Set([
   '.woff2',
   '.zip',
 ]);
-const ignoredDirectories = new Set(['.git', 'coverage', 'dist', 'node_modules']);
+const ignoredDirectories = new Set(['.git', '.tmp', 'coverage', 'dist', 'node_modules']);
 
 function collectBinaryFiles(directory, files = []) {
   for (const entry of readdirSync(directory)) {
@@ -59,7 +60,7 @@ function collectBinaryFiles(directory, files = []) {
     const stats = statSync(absolute);
     if (stats.isDirectory()) collectBinaryFiles(absolute, files);
     else if (binaryExtensions.has(extname(entry).toLowerCase())) {
-      files.push(relative(root, absolute));
+      files.push(relative(root, absolute).replaceAll('\\', '/'));
     }
   }
   return files;

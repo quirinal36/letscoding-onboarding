@@ -31,7 +31,8 @@
 
 ### 세계관 레퍼런스
 
-- 파일: docs/art-concepts/world-concept-08.png
+- 승인 마스터 파일: docs/art-concepts/world-map-moa-v3.png
+- 원형 공간 레퍼런스: docs/art-concepts/world-concept-08.png
 - 역할: 세계의 공간 구조, 부유섬의 깊이, 중앙 랜드마크, 하늘과 구름,
   섬을 연결하는 길과 카메라 이동 규모의 기준
 - 유지할 요소:
@@ -45,15 +46,26 @@
 
 ### 모아 캐릭터 시트
 
-- 기준 파일: docs/art-concepts/char-moa-01.png
-- 역할: 모아의 얼굴, 피부색, 체형, 의상, 소품, 재질과 색상의 단일 기준
+- 히어로 기준 파일: docs/art-concepts/char-moa-reimagined-v1.png
+- 턴어라운드 기준 파일: docs/art-concepts/char-moa-reimagined-turnaround-v1.png
+- 행동·표정 기준 파일: docs/art-concepts/char-moa-reimagined-actions-v1.png
+- 역할:
+  히어로 이미지는 얼굴·헤어·재질과 전체 인상을, 턴어라운드는 체형·의상 구조와
+  소품 위치를, 행동 시트는 걷기·가리키기·씨앗 들기와 기쁜 표정의 기준을 담당한다.
 - 고정 디자인:
-  노란 모자, 흰색 상의, 연보라색 멜빵바지, 짙은 남색 부츠,
-  노란 크로스백, 짧은 짙은 갈색 머리, 세로로 긴 짙은 눈,
-  코랄색 볼, 큰 머리와 짧은 팔다리의 토이 비율
+  따뜻한 주근깨 얼굴, 세련된 호박빛 갈색 눈, 한 가닥이 위로 흐르는 짙은 적갈색의
+  웨이브 단발, 크림색 하이칼라 셔츠, 금색 파이핑과 곡선형 코트 자락이 있는
+  라벤더 탐험 코트, 라일락색 쇼츠, 짙은 남색 레깅스, 황동 장식의 남색 여행 부츠,
+  비대칭으로 두른 선명한 노란 스카프, 원형 황동 잠금장치가 있는 머스터드색
+  크로스백, 같은 손목에 착용한 황동·유리 아이디어 컴퍼스
+- 체형과 재질:
+  약 4등신의 애니메이션 친화적인 비율을 유지한다. 부드러운 매트 클레이 기반에
+  섬세한 직물 결, 은은하게 마모된 가죽 클레이, 브러시드 황동과 반투명 유리를
+  사용하며 값싼 완구나 유아용 마스코트처럼 단순화하지 않는다.
 - 캐릭터 연속성:
-  모든 장면에서 얼굴, 머리 모양, 피부색, 체형, 의상, 가방 위치와 색을 유지한다.
-  모아를 나이가 다른 인물이나 사실적인 인간으로 재해석하지 않는다.
+  모든 장면에서 얼굴, 주근깨, 앞머리 컬, 피부색, 체형, 의상 구조, 스카프,
+  가방 스트랩과 컴퍼스의 착용 손목을 유지한다. 모아를 나이가 다른 인물,
+  과도한 치비 캐릭터 또는 사실적인 인간으로 재해석하지 않는다.
 - 화면 비중:
   모아는 장면의 핵심 행동이 읽히는 크기로 배치하되, 부유섬의 규모도 함께 보이게 한다.
   중요한 순간에는 화면 중앙 40% 안에 둔다.
@@ -61,16 +73,18 @@
   한 클립에서는 한 가지 핵심 행동만 수행한다.
   복잡한 손동작, 빠른 달리기, 여러 물건을 연속해서 주고받는 행동은 피한다.
 - 제작 전 보완 시트:
-  기준 이미지를 바탕으로 정면, 좌우 3/4, 측면, 뒷면,
-  걷기, 가리키기, 물건 들기, 중립 표정, 기쁜 표정 기준 이미지를 만든다.
-  이 파생 시트가 승인되기 전에는 유료 영상 렌더를 시작하지 않는다.
+  승인된 턴어라운드와 행동·표정 시트를 모든 장면 스틸의 공통 캐릭터
+  레퍼런스 세트로 사용한다. 이 기준 세트를 바꾸지 않고 유료 영상 렌더까지 유지한다.
 
 ### 레퍼런스 우선순위
 
-1. 모아의 정체성과 의상은 char-moa-01.png를 최우선으로 따른다.
-2. 공간과 카메라 규모는 world-concept-08.png를 따른다.
-3. 두 이미지의 재질이 충돌하면 세계를 모아와 같은 부드러운 매트 클레이 재질로 통일한다.
-4. 실제 브랜드 로고와 화면 카피는 영상에 굽지 않고 HTML UI로 표시한다.
+1. 모아의 얼굴과 최종 인상은 char-moa-reimagined-v1.png를 최우선으로 따른다.
+2. 체형·의상 구조·소품 위치는 char-moa-reimagined-turnaround-v1.png를 따른다.
+3. 행동과 표정은 char-moa-reimagined-actions-v1.png를 따른다.
+4. 공간 배치와 카메라 규모는 world-map-moa-v3.png를 따른다.
+5. 캐릭터와 세계의 재질이 충돌하면 승인된 캐릭터의 정교한 매트 클레이,
+   직물, 가죽 클레이, 브러시드 황동과 유리 재질을 세계 안에서 자연스럽게 통합한다.
+6. 실제 브랜드 로고와 화면 카피는 영상에 굽지 않고 HTML UI로 표시한다.
 
 ## 3. 공통 스타일과 시각 규칙
 
@@ -78,7 +92,7 @@
 
 아래 영문 프리앰블은 모든 장면 스틸 프롬프트에 글자 하나까지 동일하게 사용한다.
 
-~~~text
+```text
 A premium whimsical floating-island world rendered as one cohesive soft matte clay
 diorama. Rounded low-poly forms, elegant toy-like proportions, refined pastel
 storybook architecture, lush green grass over faceted warm-brown rock islands,
@@ -87,14 +101,18 @@ shadows, subtle atmospheric depth, restrained bloom and tilt-shift miniature
 photography. Sophisticated, cinematic and inviting, never childish or overly glossy.
 
 Moa is the only visible character and must remain identical to the approved character
-sheet: yellow cap, white shirt, lavender overalls, dark navy boots, yellow crossbody
-bag, short dark-brown hair, warm skin, vertical dark eyes and coral cheeks.
+references: warm freckled face, refined amber-brown eyes, dark-auburn wavy bob with one
+swept curl, cream high-collar shirt, lavender explorer coat with curved tails and gold
+piping, lilac shorts, deep-navy leggings, brass-trimmed navy travel boots, sunny-yellow
+asymmetrical scarf, mustard-yellow crossbody maker satchel with a circular brass clasp,
+and a brass-and-glass idea compass worn on the same wrist. Keep the approved four-head-tall
+proportions and premium fabric, leather-clay, brushed-brass and translucent-glass detail.
 
 Cohesive palette: sky blue #A9C8E8, cloud cream #F7EEDC, grass green #91AE56,
 warm rock brown #8A5A3B, lavender #8E80CF, sunny yellow #F2C64D and coral #E97C61.
 Centered cinematic composition, clear foreground and destination, soft depth of field,
 no text, no letters, no numbers, no logos, no watermark, no photorealistic humans.
-~~~
+```
 
 ### 시각 규칙
 
@@ -422,7 +440,8 @@ no text, no letters, no numbers, no logos, no watermark, no photorealistic human
 
 ### 금지 사항
 
-- 모아의 의상, 모자, 가방, 피부색, 얼굴 또는 신체 비율 변경
+- 모아의 얼굴, 주근깨, 적갈색 웨이브 단발과 앞머리 컬, 의상 구조, 스카프,
+  가방, 컴퍼스 착용 손목, 피부색 또는 4등신 신체 비율 변경
 - 모아 외의 불필요한 인물이나 마스코트 추가
 - 한 장면 안에서 모아에게 여러 복잡한 행동을 연속 수행하게 하는 것
 - 사실적인 인간 피부·손·얼굴, 공포스럽거나 지나치게 어두운 분위기
@@ -438,7 +457,9 @@ no text, no letters, no numbers, no logos, no watermark, no photorealistic human
 ### 합격 기준
 
 - 모든 장면에서 모아가 동일 인물로 즉시 인식된다.
-- 노란 모자, 연보라색 멜빵바지, 노란 가방과 짙은 남색 부츠가 유지된다.
+- 적갈색 웨이브 단발과 앞머리 컬, 라벤더 탐험 코트, 노란 스카프,
+  머스터드색 가방, 아이디어 컴퍼스와 황동 장식의 남색 부츠가 유지된다.
+- 캐릭터의 얼굴·의상·재질 밀도가 승인된 히어로 이미지와 같은 프리미엄 수준을 유지한다.
 - 여섯 장면이 하나의 연결된 부유섬 세계로 보이고 색·조명·재질이 일관된다.
 - 아이디어 → 제작 → 공개 → 발견 → 성장 → 라운지의 흐름이 설명 없이도 이해된다.
 - 각 장면의 핵심 행동과 HTML 카피가 같은 메시지를 전달한다.
@@ -455,8 +476,8 @@ no text, no letters, no numbers, no logos, no watermark, no photorealistic human
 ## 10. 제작 순서와 승인 게이트
 
 1. 회사명, 브랜드명, CTA와 여섯 장면 카피를 최종 승인한다.
-2. char-moa-01.png를 기준으로 모아의 다각도·행동·표정 캐릭터 시트를 완성하고 승인한다.
-3. 여섯 섬의 위치, 이동 방향, 태양과 구름층을 담은 마스터 월드맵을 승인한다.
+2. char-moa-reimagined-v1.png와 승인된 턴어라운드·행동 시트를 모아의 기준 세트로 확정한다.
+3. 새 모아가 반영된 world-map-moa-v3.png를 마스터 월드맵으로 승인한다.
 4. 동일한 스타일 프리앰블과 한 가지 이미지 모델로 여섯 장면 스틸을 만든다.
 5. 여섯 스틸에서 모아, 팔레트, 조명, 렌즈감과 세계 구조의 일관성을 검수한다.
 6. Seedance 2.5의 시작 프레임·종료 프레임·화면비·길이·가격 자격 테스트를 수행한다.

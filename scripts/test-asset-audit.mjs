@@ -12,6 +12,7 @@ const fixtureRoot = mkdtempSync(join(tmpdir(), 'pastel-park-asset-audit-'));
 const assetPath = 'assets/sample.png';
 const assetBytes = Buffer.from('deterministic binary fixture');
 const assetHash = createHash('sha256').update(assetBytes).digest('hex');
+const videoPath = 'assets/unregistered.mp4';
 
 const validRecord = {
   id: 'fixture-sample',
@@ -76,6 +77,13 @@ try {
     success: false,
     messages: ['PROV-UNREGISTERED'],
   });
+  writeFileSync(resolve(fixtureRoot, videoPath), Buffer.from('deterministic mp4 fixture'));
+  expectResult('unregistered mp4', {
+    assets: [validRecord],
+    success: false,
+    messages: [`PROV-UNREGISTERED ${videoPath}`],
+  });
+  rmSync(resolve(fixtureRoot, videoPath));
   expectResult('duplicate id and path', {
     assets: [validRecord, validRecord],
     success: false,
