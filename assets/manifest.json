@@ -1713,6 +1713,117 @@
         "notes": "사용자의 제작 요청과 승인된 story.md 범위에 따라 프로젝트 내 배포 사용을 검토했다."
       },
       "notes": "1920×1080, 24fps, 5 seconds; final-frame seeking verified."
+    },
+    {
+      "id": "storyboard-v2-scene-05-thumbnails",
+      "path": "docs/storyboard-v2/scene-05-works-stream-v2.png",
+      "type": "storyboard-still",
+      "mediaType": "image/png",
+      "creator": "OpenAI image generation, directed by project owner and Codex",
+      "source": "Precise object edit of the approved Scene 5 storyboard still",
+      "acquiredAt": "2026-08-24",
+      "license": "Project-owned generated output; subject to OpenAI service terms",
+      "modified": true,
+      "modificationNotes": "Replaced blank card fronts with distinct text-free fictional game and utility thumbnails while preserving the approved composition.",
+      "sha256": "5209c17c45d9d9c6d58082863f7906d11388dac8a853fdd3f8cd8481057d51a6",
+      "evidence": [
+        "docs/story.md",
+        "docs/storyboard-v2/video-prompts/scene-05-works-stream-extension.txt"
+      ],
+      "basedOnAssetIds": ["storyboard-v2-scene-05"],
+      "releaseScope": "documentation",
+      "aiGeneration": {
+        "provider": "OpenAI",
+        "tool": "Built-in image generation",
+        "model": "ImageGen",
+        "generatedAt": "2026-08-24",
+        "promptEvidence": "docs/storyboard-v2/video-prompts/scene-05-works-stream-extension.txt",
+        "inputAssetIds": ["storyboard-v2-scene-05"],
+        "inputStatement": "The approved Scene 5 still was used only as the edit target; card artwork was generated as original fictional text-free imagery."
+      }
+    },
+    {
+      "id": "storyboard-v2-scene-05-thumbnails-final",
+      "path": "docs/storyboard-v2/scene-05-works-stream-v3.png",
+      "type": "storyboard-still",
+      "mediaType": "image/png",
+      "creator": "OpenAI image generation, directed by project owner and Codex",
+      "source": "Targeted refinement of the revised Scene 5 storyboard still",
+      "acquiredAt": "2026-08-24",
+      "license": "Project-owned generated output; subject to OpenAI service terms",
+      "modified": true,
+      "modificationNotes": "Replaced the foreground platform-game character with an original lavender-and-teal robot while preserving every card thumbnail and the approved composition.",
+      "sha256": "b97d45584f022a9b41a6f96f9cf27a0722478bac246795c1318637e513051e5f",
+      "evidence": [
+        "docs/story.md",
+        "docs/storyboard-v2/video-prompts/scene-05-works-stream-extension.txt"
+      ],
+      "basedOnAssetIds": ["storyboard-v2-scene-05-thumbnails"],
+      "releaseScope": "documentation",
+      "aiGeneration": {
+        "provider": "OpenAI",
+        "tool": "Built-in image generation",
+        "model": "ImageGen",
+        "generatedAt": "2026-08-24",
+        "promptEvidence": "docs/storyboard-v2/video-prompts/scene-05-works-stream-extension.txt",
+        "inputAssetIds": ["storyboard-v2-scene-05-thumbnails"],
+        "inputStatement": "The first revised Scene 5 still was used as the edit target; only the foreground fictional character was replaced with an original robot design."
+      }
+    },
+    {
+      "id": "storyboard-v2-scene-06-nana",
+      "path": "docs/storyboard-v2/scene-06-lounge-entry-nana-v2.png",
+      "type": "storyboard-still",
+      "mediaType": "image/png",
+      "creator": "OpenAI image generation, directed by project owner and Codex",
+      "source": "Precise character replacement edit of the approved Scene 6 storyboard still",
+      "acquiredAt": "2026-08-24",
+      "license": "Project-owned generated output; subject to OpenAI service terms",
+      "modified": true,
+      "modificationNotes": "Replaced the golden-retriever concierge with Nana while preserving Moa, the Lounge architecture, camera and composition.",
+      "sha256": "d49f39e67f0dd94d359476551efbf4f6173253a7d0acef2e4e6438aae5cec195",
+      "evidence": [
+        "docs/story.md",
+        "docs/storyboard-v2/video-prompts/scene-06-lounge-extension.txt"
+      ],
+      "basedOnAssetIds": ["storyboard-v2-scene-06"],
+      "releaseScope": "documentation",
+      "aiGeneration": {
+        "provider": "OpenAI",
+        "tool": "Built-in image generation",
+        "model": "ImageGen",
+        "generatedAt": "2026-08-24",
+        "promptEvidence": "docs/storyboard-v2/video-prompts/scene-06-lounge-extension.txt",
+        "inputAssetIds": ["storyboard-v2-scene-06"],
+        "inputStatement": "The approved Scene 6 still was used as the edit target; the dog guide was replaced with the user-defined original Nana persona."
+      }
+    },
+    {
+      "id": "character-nana-turnaround-v1",
+      "path": "docs/art-concepts/char-nana-turnaround-v1.png",
+      "type": "character-turnaround",
+      "mediaType": "image/png",
+      "creator": "OpenAI image generation, directed by project owner and Codex",
+      "source": "Original Nana character reference generated from the approved Scene 6 replacement candidate",
+      "acquiredAt": "2026-08-24",
+      "license": "Project-owned generated output; subject to OpenAI service terms",
+      "modified": false,
+      "sha256": "90b3c84897ce9b07873408252c11415aaae298a535831862f9690f5a70a997fd",
+      "evidence": [
+        "docs/story.md",
+        "docs/storyboard-v2/video-prompts/scene-06-lounge-extension.txt"
+      ],
+      "basedOnAssetIds": ["storyboard-v2-scene-06-nana"],
+      "releaseScope": "documentation",
+      "aiGeneration": {
+        "provider": "OpenAI",
+        "tool": "Built-in image generation",
+        "model": "ImageGen",
+        "generatedAt": "2026-08-24",
+        "promptEvidence": "docs/storyboard-v2/video-prompts/scene-06-lounge-extension.txt",
+        "inputAssetIds": ["storyboard-v2-scene-06-nana"],
+        "inputStatement": "The approved Nana scene still supplied character identity and outfit references for a four-view turnaround sheet."
+      }
     }
   ]
 }

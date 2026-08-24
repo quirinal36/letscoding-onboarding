@@ -4,6 +4,8 @@ Date: 2026-08-24 (Asia/Seoul)
 
 ## Decision
 
+Creative supersession after previz approval: the golden-retriever concierge in the accepted Scene 6 clip is no longer the final character direction. The approved replacement candidate is Nana, documented in `docs/art-concepts/char-nana-turnaround-v1.png` and `docs/storyboard-v2/scene-06-lounge-entry-nana-v2.png`. The existing 720p clip remains a camera-and-seam previz only and must be replaced for the final master.
+
 The six-scene story and camera direction are accepted for the web prototype. The journey begins with the world overview, moves forward in Moa's first-person view through admission, banking, making and the mechanical works carousel, then uses a physical card cover to reveal Moa only in the third-person Lounge CTA scene. No glowing connection paths, energy ribbons, portals or generated work thumbnails are present.
 
 Scene 4 to Scene 5 remains the weakest native model boundary. The assembled previz applies a short 0.08-second blend, which reads as the cream project card entering the shot. Keep a deliberate physical card wipe at this point in the final edit rather than depending on a raw model cut.

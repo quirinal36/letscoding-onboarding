@@ -74,7 +74,7 @@ export const scrollWorldSections = [
     accent: '#8E80CF',
     eyebrow: 'LET’S CODING LOUNGE',
     title: '학생들의 작품을 만나보세요.',
-    body: '모아와 안내견이 기다리고 있어요. 실제 학생 작품을 둘러보고, 다음 세계를 함께 시작해보세요.',
+    body: '모아와 스마트 가이드 Nana가 기다리고 있어요. 실제 학생 작품을 둘러보고, 다음 세계를 함께 시작해보세요.',
     tags: ['실제 학생 작품', '라운지 입장'],
     scroll: 2.3,
     linger: 0.56,
