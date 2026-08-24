@@ -27,21 +27,23 @@ describe('렛츠코딩 라운지 스크롤 월드', () => {
     );
     expect(scrollWorldSections).toHaveLength(6);
     expect(scrollWorldSections.map((scene) => scene.id)).toEqual([
-      'idea-island',
-      'creator-atelier',
-      'launch-observatory',
-      'gallery-garden',
-      'growth-archive',
-      'letscoding-lounge',
+      'world-overview',
+      'admission-studio',
+      'lounge-bank',
+      'making-academy',
+      'works-carousel',
+      'lounge-entry',
     ]);
-    expect(scrollWorldSections.at(0)?.cta?.primary.href).toBe('/works');
-    expect(scrollWorldSections.at(-1)?.cta?.primary.href).toBe('/works');
+    expect(scrollWorldSections.at(0)?.cta).toBeUndefined();
+    expect(scrollWorldSections.at(-1)?.cta?.primary.href).toBe(
+      'https://lounge.letscoding.kr/works',
+    );
 
     expect(mountScrollWorld).toHaveBeenCalledTimes(1);
     const config = vi.mocked(mountScrollWorld).mock.calls.at(0)?.at(1);
     expect(config).toMatchObject({
       desktopOnly: true,
-      crossfade: 0.22,
+      crossfade: 0.18,
       connectors: [],
       sections: scrollWorldSections,
     });

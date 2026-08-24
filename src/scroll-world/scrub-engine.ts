@@ -526,6 +526,12 @@ function mountScrollWorld(container: HTMLElement, config: ScrollWorldConfig): ()
     );
     if (near !== activeIndex) {
       activeIndex = near;
+      container.dataset.activeScene = String(near);
+      container.dispatchEvent(
+        new CustomEvent('scrollworldscenechange', {
+          detail: { index: near, id: SECTIONS[near]?.id || '' },
+        }),
+      );
       dots.forEach((d, k) => {
         const active = k === near;
         d.classList.toggle('is-active', active);
@@ -672,6 +678,7 @@ function mountScrollWorld(container: HTMLElement, config: ScrollWorldConfig): ()
     });
     container.replaceChildren();
     container.classList.remove('sw-root');
+    delete container.dataset.activeScene;
   };
 }
 
