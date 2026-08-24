@@ -1,7 +1,7 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:5408e595-e8a4-5b45-88a3-79f1c1516997",
+  "serialNumber": "urn:uuid:fde70c04-60ee-5f38-a063-4405886038c3",
   "version": 1,
   "metadata": {
     "component": {
@@ -591,6 +591,18 @@
       "type": "library",
       "name": "@monogrid/gainmap-js",
       "version": "3.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@openai/sites-vite-plugin",
+      "version": "0.2.0",
       "licenses": [
         {
           "license": {

@@ -53,6 +53,7 @@ Generated from package-lock.json. Review package source distributions for comple
 | @jridgewell/trace-mapping | 0.3.31 | MIT |
 | @mediapipe/tasks-vision | 0.10.17 | Apache-2.0 |
 | @monogrid/gainmap-js | 3.4.0 | MIT |
+| @openai/sites-vite-plugin | 0.2.0 | MIT |
 | @oxc-project/types | 0.146.0 | MIT |
 | @react-three/drei | 10.7.8 | MIT |
 | @react-three/fiber | 9.7.0 | MIT |
