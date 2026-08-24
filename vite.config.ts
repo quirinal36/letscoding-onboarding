@@ -16,32 +16,6 @@ export default defineConfig({
       output: {
         entryFileNames: (chunk) =>
           chunk.name === 'worker' ? 'server/index.js' : 'assets/[name]-[hash].js',
-        codeSplitting: {
-          minSize: 20_000,
-          groups: [
-            {
-              name: 'three-runtime',
-              test: /node_modules[\\/](?:three|@react-three)/,
-              priority: 3,
-              maxSize: 480_000,
-              includeDependenciesRecursively: false,
-            },
-            {
-              name: 'react-runtime',
-              test: /node_modules[\\/](?:react|react-dom|zustand)/,
-              priority: 2,
-              maxSize: 300_000,
-              includeDependenciesRecursively: false,
-            },
-            {
-              name: 'vendor',
-              test: /node_modules/,
-              priority: 1,
-              maxSize: 450_000,
-              includeDependenciesRecursively: false,
-            },
-          ],
-        },
       },
     },
   },
